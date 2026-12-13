@@ -1,0 +1,74 @@
+[
+  {
+    "pt": "A demanda cavalleiresca",
+    "en": "The Knight’s Quest",
+    "tracks": [
+      1,
+      6,
+      7,
+      8
+    ]
+  },
+  {
+    "pt": "O mundo moderno",
+    "en": "The Modern World",
+    "tracks": [
+      9,
+      10,
+      11,
+      25
+    ]
+  },
+  {
+    "pt": "Uma canção de esperança",
+    "en": "A Song About Hope",
+    "tracks": [
+      3,
+      7,
+      15,
+      21,
+      27
+    ]
+  },
+  {
+    "pt": "Memoria e tempo",
+    "en": "Memory and Time",
+    "tracks": [
+      8,
+      9,
+      15,
+      16
+    ]
+  },
+  {
+    "pt": "Fé e Providencia",
+    "en": "Faith and Providence",
+    "tracks": [
+      1,
+      19,
+      21,
+      25,
+      27
+    ]
+  },
+  {
+    "pt": "Guerra e justiça",
+    "en": "War and Justice",
+    "tracks": [
+      3,
+      6,
+      23,
+      27
+    ]
+  },
+  {
+    "pt": "A suite completa",
+    "en": "The Warriors Revenge",
+    "tracks": [
+      2,
+      3,
+      4,
+      27
+    ]
+  }
+]

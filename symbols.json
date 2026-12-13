@@ -1,0 +1,277 @@
+[
+  {
+    "pt": [
+      "Garrafa",
+      "Mensagem, memoria e transmissão"
+    ],
+    "en": [
+      "Bottle",
+      "Message, memory, transmission"
+    ],
+    "song": null
+  },
+  {
+    "pt": [
+      "Oceano",
+      "Tempo, distancia e desconhecido"
+    ],
+    "en": [
+      "Ocean",
+      "Time, distance, the unknown"
+    ],
+    "song": null
+  },
+  {
+    "pt": [
+      "Cavalleiro",
+      "Coragem, missão e responsabilidade"
+    ],
+    "en": [
+      "Knight",
+      "Courage, mission, responsibility"
+    ],
+    "song": 1
+  },
+  {
+    "pt": [
+      "Santo Graal",
+      "Graça, pureza e reconciliação"
+    ],
+    "en": [
+      "Holy Grail",
+      "Grace, purity, reconciliation"
+    ],
+    "song": 1
+  },
+  {
+    "pt": [
+      "Excalibur",
+      "Soberania, poder e justiça"
+    ],
+    "en": [
+      "Excalibur",
+      "Sovereignty, power, justice"
+    ],
+    "song": 7
+  },
+  {
+    "pt": [
+      "Corôa",
+      "Dignidade e auctoridade"
+    ],
+    "en": [
+      "Crown",
+      "Dignity and authority"
+    ],
+    "song": 21
+  },
+  {
+    "pt": [
+      "Rei",
+      "Ordem e responsabilidade"
+    ],
+    "en": [
+      "King",
+      "Order and responsibility"
+    ],
+    "song": 3
+  },
+  {
+    "pt": [
+      "Montanha",
+      "Lar, identidade e ascensão"
+    ],
+    "en": [
+      "Mountain",
+      "Home, identity, ascent"
+    ],
+    "song": 6
+  },
+  {
+    "pt": [
+      "Floresta",
+      "Inconsciente, provação e natureza"
+    ],
+    "en": [
+      "Forest",
+      "Unconscious, trial, nature"
+    ],
+    "song": 7
+  },
+  {
+    "pt": [
+      "Deserto",
+      "Peregrinação e soffrimento"
+    ],
+    "en": [
+      "Desert",
+      "Pilgrimage and suffering"
+    ],
+    "song": 21
+  },
+  {
+    "pt": [
+      "Sonho",
+      "Illusão, revelação e transformação"
+    ],
+    "en": [
+      "Dream",
+      "Illusion, revelation, change"
+    ],
+    "song": 19
+  },
+  {
+    "pt": [
+      "Bardo",
+      "Transmissão da memoria"
+    ],
+    "en": [
+      "Bard",
+      "Passing on memory"
+    ],
+    "song": 27
+  },
+  {
+    "pt": [
+      "Trompa",
+      "Chamamento collectivo"
+    ],
+    "en": [
+      "Horn",
+      "A collective call"
+    ],
+    "song": 6
+  },
+  {
+    "pt": [
+      "Fogo",
+      "Fé, combate e purificação"
+    ],
+    "en": [
+      "Fire",
+      "Faith, combat, purification"
+    ],
+    "song": 21
+  },
+  {
+    "pt": [
+      "Pedra",
+      "Permanencia e firmeza"
+    ],
+    "en": [
+      "Stone",
+      "Permanence and resolve"
+    ],
+    "song": null
+  },
+  {
+    "pt": [
+      "Noite",
+      "Incerteza e desespero"
+    ],
+    "en": [
+      "Night",
+      "Uncertainty and despair"
+    ],
+    "song": 3
+  },
+  {
+    "pt": [
+      "Aurora",
+      "Esperança e regeneração"
+    ],
+    "en": [
+      "Dawn",
+      "Hope and renewal"
+    ],
+    "song": 3
+  },
+  {
+    "pt": [
+      "Sol",
+      "Luz e restauração"
+    ],
+    "en": [
+      "Sun",
+      "Light and restoration"
+    ],
+    "song": 7
+  },
+  {
+    "pt": [
+      "Alma",
+      "Identidade espiritual"
+    ],
+    "en": [
+      "Soul",
+      "Spiritual identity"
+    ],
+    "song": 11
+  },
+  {
+    "pt": [
+      "Besta",
+      "Mal e deshumanização"
+    ],
+    "en": [
+      "Beast",
+      "Evil and dehumanisation"
+    ],
+    "song": 25
+  },
+  {
+    "pt": [
+      "Machina",
+      "Artificialidade e condicionamento"
+    ],
+    "en": [
+      "Machine",
+      "Artifice and conditioning"
+    ],
+    "song": 9
+  },
+  {
+    "pt": [
+      "Vazio",
+      "Futuro desconhecido"
+    ],
+    "en": [
+      "Void",
+      "An unknown future"
+    ],
+    "song": 16
+  },
+  {
+    "pt": [
+      "Terra Promettida",
+      "Regeneração e destino"
+    ],
+    "en": [
+      "Promised Land",
+      "Renewal and destiny"
+    ],
+    "song": 21
+  },
+  {
+    "pt": [
+      "Providencia",
+      "Designio divino"
+    ],
+    "en": [
+      "Providence",
+      "Divine design"
+    ],
+    "song": 19
+  },
+  {
+    "pt": [
+      "Eternidade",
+      "Transcendencia da mortalidade"
+    ],
+    "en": [
+      "Eternity",
+      "Transcending mortality"
+    ],
+    "song": 25
+  }
+]
